@@ -1,1 +1,1 @@
-# cross-disease-single-cell-atlas-of-the-human-heart
+# cross-disease-human-heart-single-cell-atlas
